@@ -1,0 +1,4 @@
+interface:
+  display_name: "童年动画的直闪相册"
+  short_description: "把代表人物和名场面拍成真人直闪相册，先审 4–5 张，通过后完成 15–30 张"
+  default_prompt: "用 $flashback-photo-album 做《成龙历险记》真人直闪相册，每张都要认得出代表人物和名场面，先给我看 4–5 张，等我通过后再做余下的图。"

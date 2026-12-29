@@ -1,0 +1,15 @@
+assets/
+*.local.*
+*.webp
+*.jpg
+*.jpeg
+*.png
+*.heic
+*.zip
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+*.log
+.DS_Store
+Thumbs.db
